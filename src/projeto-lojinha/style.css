@@ -9,7 +9,7 @@ body {
 #cabecalho-principal {
     background-color: #ffffff;
     border-bottom: 2px solid #e0e0e0;
-    color: black;
+    color: darkslategray;
     padding: 20px;
 }
 
@@ -27,12 +27,12 @@ body {
     border: 1px solid #cccccc;
     padding: 8px;
     margin-bottom: 8px;
-     max-width: 600px;
+    max-width: 600px;
     margin: 0 auto;
 }
 
 .link-nav {
-    color: darkgreen;
+    color: darks;
     text-decoration: none;
     margin-right: 10px;
 }
